@@ -1,0 +1,9 @@
+# File: /etc/group
+root::0:root
+daemon::1:root,daemon
+bin::2:root,bin,daemon
+sys::3:root
+sudo::4:
+users::1001:alice,bob,carol,dave,eve
+staff::1002:alice,bob,eve
+admins::1003:eve

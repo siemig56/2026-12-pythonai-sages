@@ -33,8 +33,3 @@ Wykorzystując dane z sensorów pobrane podczas symulacji misji kosmicznej,
 stwórz wykresy:
 - actinogram,
 - wykres aktywności z podziałem na dni.
-
-## Przykłady
-
-![Actinogram](solution/example-1.png)
-![Activity Diagram](solution/example-2.png)
