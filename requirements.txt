@@ -1,2 +1,4 @@
 pip>=26.3
 tzdata>=2026.6
+
+matplotlib
