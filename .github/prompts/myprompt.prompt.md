@@ -1,0 +1,11 @@
+Generując kod:
+- zawsze używaj najnowszej wersji języka programowania, jeśli nie podano inaczej,
+- zawsze używaj najnowszej wersji frameworka, jeśli nie podano inaczej,
+- zawsze używaj najnowszej wersji bibliotek, jeśli nie podano inaczej,
+- preferuj użycie wbudowanych funkcji i modułów języka programowania zamiast zewnętrznych bibliotek, jeśli nie ma wyraźnej potrzeby ich użycia (np. urllib.request w Pythonie zamiast requests),
+- jeżeli generujesz funkcje, to stwórz do niej dokumentację w formacie docstring, która opisuje jej działanie, parametry wejściowe i zwracane wartości,
+- zawsze używaj typowania zmiennych w parametrach funkcji, metod, w klasach itp, jeśli język programowania to umożliwia (np. Python, TypeScript),
+- przy generowaniu docstring używaj języka angielskiego, chyba że wyraźnie poproszono o użycie innego języka,
+- przy generowaniu docstring dodawaj przykłady użycia funkcji w formacie doctest, jeśli jest to możliwe i sensowne,
+- przy generowaniu docstring dodawaj opis wyjątków, które mogą być zgłoszone przez funkcję, jeśli jest to możliwe i sensowne,
+- w kodzie wykorzystującym bibliotekę pandas, zawsze staraj się użyć method chaining zamiast przypisywania wyników do nowych zmiennych,
